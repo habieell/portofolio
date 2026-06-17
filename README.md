@@ -61,3 +61,4 @@ Push to GitHub and import into **Vercel** — zero config. The site is already o
 ---
 
 Accessibility: respects `prefers-reduced-motion`, custom cursor disabled on touch devices.
+# portofolio
